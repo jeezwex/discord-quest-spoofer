@@ -2,7 +2,7 @@
 
 A lightweight, zero-overhead CLI utility to spoof running game processes for Discord quests and orbs farming without downloading heavy game clients.
 
-```text
+
  ██████╗  ██████╗  ██████╗  ██╗ ███████╗ ██╗   ██╗
 ██╔═══██╗ ██╔══██╗ ██╔══██╗ ██║ ██╔════╝ ╚██╗ ██╔╝
 ██║   ██║ ██████╔╝ ██████╔╝ ██║ █████╗    ╚████╔╝ 
@@ -11,17 +11,14 @@ A lightweight, zero-overhead CLI utility to spoof running game processes for Dis
  ╚═════╝  ╚═╝  ╚═╝ ╚═════╝  ╚═╝ ╚═╝        ╚═╝   
        :: DISCORD ORBS QUEST SPOOFER ::
 
-## Features
+ Features
 
 - **Zero Overhead**: Uses a compiled C binary in a sleeping/paused state (< 2 MB RAM, 0% CPU usage).
 - **Graceful Shutdown**: Properly handles OS signals (`SIGINT`, `SIGTERM`) to prevent orphaned processes.
 - **Config-Driven**: Games are decoupled into `games.json` for easy updates.
 - **Cross-Platform**: Supports both Linux and Windows environments.
 
-## Project Structure
-
-```text
-.
+ Project Structure
 ├── .gitignore
 ├── README.md
 └── src
@@ -31,10 +28,10 @@ A lightweight, zero-overhead CLI utility to spoof running game processes for Dis
     └── main.py
     
     
-    ##How It Works
+   
 Discord scans running OS processes by executable name (e.g., GenshinImpact.exe). This tool copies a lightweight paused dummy binary under the target executable name into an isolated runtime directory (~/.discord_spoof_games/) and starts it as a child process.
 
-##Getting Started
+How it works
 1. Build the dummy binary
 On Linux:
 
